@@ -5,10 +5,10 @@ Requirements
 [ done ] Three Images
 
 Select TWO Additional Features to Add  
-[ no ] Feature 1 - Flexbox
+[ yes ] Feature 1 - Flexbox
 [ no ] Feature 2 - Flip Card
 [ no ] Feature 3 - Animation
-[ no ] Feature 4 - Linear Gradient
+[ yes ] Feature 4 - Linear Gradient
 [ no ] Feature 5 - Use <details> and <summary>
 -->
 
@@ -40,6 +40,23 @@ body{
   padding: 2px;
  }
 
+ .food{ 
+  display:flex; 
+  justify-content: center;
+ }
+
+
+ h1{
+  background-image: linear-gradient(pink, rgb(110, 240, 110),white );
+ }
+
+ h2{
+  background-image: linear-gradient(lavender, rgb(225, 100, 236), white);
+ }
+ 
+ h3{
+  background-image: linear-gradient(pink,  rgb(248, 139, 157),  rgb(231, 145, 159));
+ }
   </style>
 </head>
 <body>
@@ -55,12 +72,12 @@ body{
   <span class="pink">The old westbury Gardens </span><br>
   </div>
  <h2> Thee Food & Drinks Menu</h2>
-
+<div class="food">
  <img src="https://images.template.net/212/Free-Tea-Party-Menu-Template-2x.jpg" width="300">
  
  <img src="https://anordinaryhousewife.com/wp-content/uploads/2020/05/THM-Tea-Party-Menu-464x600.jpg" width="300">
 
-
+</div>
 <h3> 
   A checklist
 </h3>
